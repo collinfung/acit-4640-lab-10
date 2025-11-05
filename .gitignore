@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+crash.log
+
+# Packer
+packer_cache/
+*.pkrvars.hcl
+
+# Keys
+*.pem
+*.pub
+key_data
+
+# OS files
+.DS_Store
